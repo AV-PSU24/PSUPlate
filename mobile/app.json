@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "PSUPlate",
+    "slug": "psuplate",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#001E44"
+    },
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#001E44"
+      }
+    }
+  }
+}
